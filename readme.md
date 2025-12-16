@@ -1,1 +1,1 @@
-These are the little programs I used while learning about algorithmic complexity. Further descriptions and results are recorded in my [personal knowledge archive](http://localhost:5173/knowledge/algorithmic_complexity).
+These are the little programs I created while learning about algorithmic complexity. Further descriptions and results are recorded in my [personal knowledge archive](https://pidde.dev/knowledge/algorithmic_complexity).
